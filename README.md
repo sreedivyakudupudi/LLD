@@ -17,3 +17,26 @@ A Python-based RPG Character Creation System demonstrating object-oriented progr
 - Object-Oriented Programming
 - Builder Design Pattern
 - Prototype Design Pattern
+
+# [Media Player ](https://github.com/sreedivyakudupudi/LLD/tree/parking/)
+A Python-based Media Player Application demonstrating object-oriented programming and the **Adapter Design Pattern**.
+
+### Features
+
+- Support multiple media formats: MP4, VLC, and AVI.
+- Define a common `MediaPlayer` interface for media playback operations.
+- Use the Adapter Pattern to integrate incompatible media player interfaces.
+- Implement separate adapters: `Mp4Adapter`, `VLCAdapter`, and `AviAdapter`.
+- Support common playback operations: play, pause, and stop.
+- Use composition to wrap existing media player objects.
+- Keep the client (`AudioPlayer`) independent of concrete media player implementations.
+- Allow new media formats to be integrated without modifying existing client code.
+- Demonstrate loose coupling, polymorphism, and the Open/Closed Principle.
+
+### Technologies
+
+- Python
+- Object-Oriented Programming (OOP)
+- Adapter Design Pattern
+- Abstraction and Polymorphism
+- Composition over Inheritance
