@@ -1,4 +1,0 @@
-ADD_MOVIE 1 "Inception" "Sci-Fi" 2010 9.5
-ADD_USER 1 "John" "Action"
-SEARCH 1 GENRE "Action"
-SEARCH_MULTI 1 "Action" 2020 8.0
