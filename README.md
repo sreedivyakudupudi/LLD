@@ -18,7 +18,7 @@ A Python-based RPG Character Creation System demonstrating object-oriented progr
 - Builder Design Pattern
 - Prototype Design Pattern
 
-# [Media Player ](https://github.com/sreedivyakudupudi/LLD/tree/parking/)
+# [Media Player ]([(https://github.com/sreedivyakudupudi/LLD/tree/parking/Adapter_mp3)])
 A Python-based Media Player Application demonstrating object-oriented programming and the **Adapter Design Pattern**.
 
 ### Features
