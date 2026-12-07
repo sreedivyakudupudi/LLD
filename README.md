@@ -44,9 +44,5 @@ A Python-based Media Player Application demonstrating object-oriented programmin
 ## Proxy Pattern
 The Proxy Pattern is a structural design pattern that provides a substitute or placeholder object for another object to control access to it.
 
-## Type	          Purpose	                                              Example
-Virtual Proxy	    Delays expensive object creation	                    Lazy image loading
-Protection Proxy	Controls access based on permissions	                Admin-only access
-Remote Proxy	    Represents an object in another process or machine	  API client
-Caching Proxy	    Caches results to avoid repeated operations	          Database query caching
-Logging Proxy	    Records access and operations	                        API request logging
+<img width="857" height="271" alt="image" src="https://github.com/user-attachments/assets/18c5b582-38ac-4632-8450-9c84a12951cd" />
+
