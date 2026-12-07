@@ -48,4 +48,7 @@ The Proxy Pattern is a structural design pattern that provides a substitute or p
 
 <img width="655" height="166" alt="image" src="https://github.com/user-attachments/assets/225baf84-0bcd-4ca5-91d9-80e189023fc4" />
 
+## Iterator Pattern
+The Iterator Pattern is used to traverse elements of a collection without exposing its internal implementation. Without it, clients may need to know how the collection is stored and implement traversal logic themselves, leading to tight coupling and duplicated code. By introducing an iterator, we separate traversal logic from the collection, improve encapsulation, and support multiple traversal strategies like forward and reverse iteration
+
 
