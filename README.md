@@ -46,3 +46,6 @@ The Proxy Pattern is a structural design pattern that provides a substitute or p
 
 <img width="857" height="271" alt="image" src="https://github.com/user-attachments/assets/18c5b582-38ac-4632-8450-9c84a12951cd" />
 
+<img width="655" height="166" alt="image" src="https://github.com/user-attachments/assets/225baf84-0bcd-4ca5-91d9-80e189023fc4" />
+
+
