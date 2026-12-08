@@ -51,4 +51,7 @@ The Proxy Pattern is a structural design pattern that provides a substitute or p
 ## Iterator Pattern
 The Iterator Pattern is used to traverse elements of a collection without exposing its internal implementation. Without it, clients may need to know how the collection is stored and implement traversal logic themselves, leading to tight coupling and duplicated code. By introducing an iterator, we separate traversal logic from the collection, improve encapsulation, and support multiple traversal strategies like forward and reverse iteration
 
+## Template Method Pattern
+The Template Method pattern defines the skeleton of an algorithm in a method, deferring some steps to subclasses. It allows you to keep the overall structure of the process consistent, while giving subclasses the flexibility to customize specific parts of the algorithm.
+
 
